@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/chatbot-frontend/chatbot-frontend.iml" filepath="$PROJECT_DIR$/chatbot-frontend/chatbot-frontend.iml" />
+      <module fileurl="file://$PROJECT_DIR$/genai - integration.iml" filepath="$PROJECT_DIR$/genai - integration.iml" />
+      <module fileurl="file://$PROJECT_DIR$/genai-backend/genai-backend.iml" filepath="$PROJECT_DIR$/genai-backend/genai-backend.iml" />
+    </modules>
+  </component>
+</project>
